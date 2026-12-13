@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-12-13T20:22:52.168Z",
+    "exportedAt": "2026-12-13T21:26:36.854Z",
     "publishedBy": "MatdoYT"
   },
   "txList": [
@@ -5018,7 +5018,7 @@
           "pol": "h",
           "directional": false,
           "directionAngle": null,
-          "country": "BLR",
+          "country": "CAS",
           "disabled": false,
           "outlet": "",
           "blobMode": "planned",
@@ -5035,7 +5035,7 @@
           "pol": "h",
           "directional": false,
           "directionAngle": null,
-          "country": "BLR",
+          "country": "CAS",
           "disabled": false,
           "outlet": "",
           "blobMode": "planned",
@@ -5052,7 +5052,7 @@
           "pol": "h",
           "directional": false,
           "directionAngle": null,
-          "country": "BLR",
+          "country": "CAS",
           "disabled": false,
           "outlet": "",
           "blobMode": "planned",
@@ -5069,7 +5069,7 @@
           "pol": "h",
           "directional": false,
           "directionAngle": null,
-          "country": "BLR",
+          "country": "CAS",
           "disabled": false,
           "outlet": "Valdoria",
           "blobMode": "planned",
@@ -5086,7 +5086,7 @@
           "pol": "h",
           "directional": false,
           "directionAngle": null,
-          "country": "BLR",
+          "country": "CAS",
           "disabled": false,
           "outlet": "",
           "blobMode": "planned",
