@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-12-01T05:05:35.177Z",
+    "exportedAt": "2026-12-13T04:50:36.951Z",
     "publishedBy": "MatdoYT"
   },
   "txList": [
@@ -3416,7 +3416,7 @@
         },
         {
           "freq": "98.3",
-          "name": "ZIP FM",
+          "name": "MAX FM",
           "pi": "B215",
           "kw": 1,
           "pol": "m",
@@ -3424,7 +3424,7 @@
           "directionAngle": 270,
           "country": "BLR",
           "disabled": false,
-          "outlet": "",
+          "outlet": "BROADVILLE",
           "blobMode": "legacy",
           "blobShapeIndex": 0,
           "blobOffsetX": 0,
