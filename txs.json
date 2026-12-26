@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-12-26T22:51:47.503Z",
+    "exportedAt": "2026-12-26T22:52:31.639Z",
     "publishedBy": "MatdoYT"
   },
   "txList": [
@@ -1315,7 +1315,7 @@
           "name": "ERIM FM",
           "pi": "K850",
           "kw": 0.056,
-          "pol": "h",
+          "pol": "v",
           "directional": false,
           "directionAngle": null,
           "country": "BLR",
