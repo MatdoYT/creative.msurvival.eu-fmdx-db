@@ -1328,8 +1328,8 @@
         },
         {
           "freq": "99.8",
-          "name": "MIX FM",
-          "pi": "C421",
+          "name": "ERIM FM",
+          "pi": "8850",
           "kw": 0.501,
           "pol": "h",
           "directional": true,
