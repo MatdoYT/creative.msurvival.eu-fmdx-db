@@ -238,22 +238,6 @@
           "blobOffsetY": 0
         },
         {
-          "freq": "100",
-          "name": "LOUNGE FM",
-          "pi": "P151",
-          "kw": 2.76,
-          "pol": "m",
-          "directional": false,
-          "directionAngle": null,
-          "country": "BLR",
-          "disabled": false,
-          "outlet": "",
-          "blobMode": "svg",
-          "blobShapeIndex": 23,
-          "blobOffsetX": 0,
-          "blobOffsetY": 0
-        },
-        {
           "freq": "100.5",
           "name": "BBC WS",
           "pi": "B901",
