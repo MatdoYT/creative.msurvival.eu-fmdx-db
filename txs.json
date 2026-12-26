@@ -1327,22 +1327,6 @@
           "blobOffsetY": 0
         },
         {
-          "freq": "99.8",
-          "name": "ERIM FM",
-          "pi": "8850",
-          "kw": 0.501,
-          "pol": "h",
-          "directional": true,
-          "directionAngle": 270,
-          "country": "BLR",
-          "disabled": false,
-          "outlet": "",
-          "blobMode": "legacy",
-          "blobShapeIndex": 0,
-          "blobOffsetX": 0,
-          "blobOffsetY": 0
-        },
-        {
           "freq": "105.9",
           "name": "Power Hit Radio",
           "pi": "5544",
