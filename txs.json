@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-12-27T00:51:02.963Z",
+    "exportedAt": "2026-12-27T00:56:05.161Z",
     "publishedBy": "MatdoYT"
   },
   "txList": [
@@ -5623,8 +5623,8 @@
       "id": "tx_1798332537140",
       "name": "Dead Rocks",
       "latlng": [
-        -1485.125,
-        749.4999999999999
+        -1485.1484375,
+        749.5
       ],
       "point": null,
       "stations": [
