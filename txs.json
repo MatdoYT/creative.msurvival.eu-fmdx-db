@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2027-01-02T04:11:04.928Z",
+    "exportedAt": "2027-01-02T04:11:37.045Z",
     "publishedBy": "MatdoYT"
   },
   "txList": [
@@ -9120,7 +9120,7 @@
           "name": "HBC R.1",
           "pi": "A111",
           "kw": 120,
-          "pol": "h",
+          "pol": "m",
           "directional": false,
           "directionAngle": null,
           "country": "HK",
